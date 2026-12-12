@@ -51,6 +51,15 @@ autocmd("BufWritePre", {
 	end,
 })
 
+autocmd("BufWritePre", {
+	desc = "Format Swift files with sourcekit-lsp (swift-format) on save",
+	group = augroup("swift_format_on_save"),
+	pattern = "*.swift",
+	callback = function(event)
+		vim.lsp.buf.format({ bufnr = event.buf, name = "sourcekit", timeout_ms = 2000 })
+	end,
+})
+
 -- -- auto format on save
 -- autocmd("BufWritePost", {
 -- 	desc = "Auto format on save",

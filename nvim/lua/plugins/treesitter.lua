@@ -19,6 +19,7 @@ require("tree-sitter-manager").setup({
         "bash",
         "terraform",
         "go",
+        "swift",
     },
     -- textobjects = {
     --     select = {

@@ -52,6 +52,7 @@ brew "7zip" # required by yazi
 brew "lazydocker"
 brew "television"
 brew "emmylua_ls"
+brew "xcode-build-server" # sourcekit-lsp support for Xcode projects
 
 # 'brew install --cask'
 cask "alt-tab"
