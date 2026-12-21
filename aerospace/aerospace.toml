@@ -6,17 +6,17 @@
 config-version = 2
 
 # Reload automatically when this file is saved
-auto-reload-config = true
+auto-reload-config = false
 
 # Enforce per-monitor layouts (see arrange.sh):
 #   built-in display -> accordion
 #   external display -> two columns, each column an accordion
 on-window-detected = [
-    { if = 'true', run = 'exec-and-forget ~/.config/aerospace/arrange.sh --window "$AEROSPACE_WINDOW_ID"' },
+    # { if = 'true', run = 'exec-and-forget ~/.config/aerospace/arrange.sh --window "$AEROSPACE_WINDOW_ID"' },
 ]
 
 # Start AeroSpace at login
-start-at-login = false
+start-at-login = true
 
 # Normalizations. See: https://nikitabobko.github.io/AeroSpace/guide#normalization
 enable-normalization-flatten-containers = true
@@ -103,6 +103,8 @@ automatically-unhide-macos-hidden-apps = false
     # See: https://nikitabobko.github.io/AeroSpace/commands#layout
     shift-alt-b = 'layout tiles horizontal vertical'
     alt-b = 'layout accordion horizontal vertical'
+    # Toggle the focused window's container between accordion and split (tiles), keeping its orientation
+    alt-s = 'layout accordion tiles'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#focus
     alt-h = 'focus left'
@@ -144,6 +146,9 @@ automatically-unhide-macos-hidden-apps = false
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#mode
     alt-shift-semicolon = 'mode service'
+
+    # Force reload the config
+    alt-r = 'reload-config'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
