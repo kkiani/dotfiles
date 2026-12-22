@@ -45,3 +45,5 @@ abbr --add envuv "UV_ENV_FILE=.env uv run"
 abbr --add env "env | fzf"
 
 abbr --add lzd "lazydocker"
+
+abbr --add cl "claude"

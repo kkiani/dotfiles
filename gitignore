@@ -5,3 +5,5 @@
 **/.mypy.ini
 .envrc
 .claude
+
+**/.claude/settings.local.json
